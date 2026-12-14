@@ -91,7 +91,16 @@ const GlobalLayout = (() => {
               <div class="info-item justify-content-center justify-content-lg-start">
                 <img src="assets/img/icon-location.png" alt="" class="info-icon">
                 <div class="info-texto text-center text-lg-start">
+                  <strong class="endereco-titulo">Unidade Bertioga</strong>
                   <p>Av. Dezenove de Maio, 367 -<br>Jardim Albatroz, Bertioga - SP, 11250-000</p>
+                </div>
+              </div>
+
+              <div class="info-item justify-content-center justify-content-lg-start">
+                <img src="assets/img/icon-location.png" alt="" class="info-icon">
+                <div class="info-texto text-center text-lg-start">
+                  <strong class="endereco-titulo">Unidade Santos</strong>
+                  <p>Av. Campos Salles, 146 -<br>Vila Matias, Santos - SP, 11013-400</p>
                 </div>
               </div>
             </div>

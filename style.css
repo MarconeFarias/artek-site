@@ -958,6 +958,14 @@ header nav a.ativo::after {
   color: #8c8c9a;
 }
 
+.endereco-titulo {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--texto-escuro);
+  margin-bottom: 2px;
+}
+
 .telefone-destaque {
   display: block;
   font-size: 22px;

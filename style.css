@@ -986,6 +986,10 @@ header nav a.ativo::after {
   font-size: 13px;
 }
 
+.rodape-cnpj {
+  font-weight: 600;
+}
+
 .rodape-legal a:hover {
   text-decoration: underline;
 }

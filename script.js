@@ -92,7 +92,7 @@ const GlobalLayout = (() => {
                 <img src="assets/img/icon-location.png" alt="" class="info-icon">
                 <div class="info-texto text-center text-lg-start">
                   <strong class="endereco-titulo">Unidade Bertioga</strong>
-                  <p>Av. Dezenove de Maio, 367 -<br>Jardim Albatroz, Bertioga - SP, 11250-000</p>
+                  <p>Av. Dezenove de Maio, 367 -<br>Jardim Albatroz, Bertioga | Riviera de São Lourenço - SP, 11250-000</p>
                 </div>
               </div>
 
@@ -110,7 +110,10 @@ const GlobalLayout = (() => {
 
         <!-- Barra Inferior -->
         <div class="rodape-bottom pt-4 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-          <p class="mb-0">Copyright &amp; Design by @Marconemidia</p>
+          <div class="rodape-empresa text-center text-md-start">
+            <p class="mb-1 rodape-cnpj">EA ASSISTENCIA TECNICA EM ELEVADORES LTDA &bull; CNPJ: 70.317.801/0001-60</p>
+            <p class="mb-0">Copyright &amp; Design by @Marconemidia</p>
+          </div>
           <div class="rodape-legal">
             <a href="termos_de_uso.html">Termos de uso</a>
             <span class="separador">|</span>
